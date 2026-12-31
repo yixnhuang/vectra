@@ -28,7 +28,8 @@ corresponding page in the
 [website documentation](https://yixuanhuang.com/projects/vectra/).
 
 By submitting a contribution, you agree that it may be distributed under the
-repository's LaTeX Project Public License terms.
+repository's terms: the GNU Affero General Public License, version 3 or any later
+version, with the additional permission in [NOTICE](NOTICE).
 
 ## Community
 

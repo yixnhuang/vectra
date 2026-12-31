@@ -6,6 +6,18 @@ Vectra follows a simple versioning scheme during early development. Public
 template interface changes, layout changes, documentation updates, and
 maintainer-facing design changes should be recorded here.
 
+## [1.3.0] - 2026-12-30
+
+### Changed
+
+- Replaced the LaTeX Project Public License with the GNU Affero General Public
+  License, version 3 or any later version. A changed template that is passed on
+  has to be open under the same license.
+- Added a permission under section 7 of that license: a CV or another document
+  made with Vectra belongs to its author, under any terms. `NOTICE` holds the
+  text.
+- Versions up to 1.2.0 keep the license under which they were given.
+
 ## [1.2.0] - 2026-09-14
 
 ### Changed

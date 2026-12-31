@@ -8,8 +8,8 @@ authors:
 repository-code: "https://github.com/yixnhuang/vectra"
 url: "https://github.com/yixnhuang/vectra"
 abstract: "An open-source LaTeX CV and resume template for academic, research, professional, and application use."
-version: "0.1.0"
-license: "LPPL-1.3c"
+version: "1.3.0"
+license: "AGPL-3.0-or-later"
 keywords:
   - CV
   - resume
@@ -26,4 +26,4 @@ preferred-citation:
       given-names: Yixuan
   repository-code: "https://github.com/yixnhuang/vectra"
   url: "https://github.com/yixnhuang/vectra"
-  version: "0.1.0"
+  version: "1.3.0"

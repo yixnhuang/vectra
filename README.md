@@ -5,7 +5,7 @@ academia, and professional applications. Vectra combines a polished fixed design
 modular content files, extensive documentation, reproducible examples, and
 print-friendly PDF output.
 
-[![License](https://img.shields.io/badge/License-LPPL_1.3c-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-AGPL--3.0--or--later-blue.svg)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Active-success.svg)](#project-status)
 [![LaTeX](https://img.shields.io/badge/LaTeX-CV%20Template-informational.svg)](#quick-start)
 [![Compiler](https://img.shields.io/badge/Compiler-pdfLaTeX-orange.svg)](#requirements)
@@ -84,15 +84,15 @@ The academic CV example demonstrates:
 ## Usage and Generated Documents
 
 Vectra is open-source software distributed under the
-[LaTeX Project Public License 1.3c or later](LICENSE).
+[GNU Affero General Public License, version 3 or any later version](LICENSE).
 
 You may use and modify the template for your own CV or resume. Documents
 generated with Vectra belong to their authors and do not need to display a
 Vectra notice, citation, watermark, or license merely because the template was
 used to produce them.
 
-Modified template versions must comply with the LPPL, identify their changes,
-and avoid implying that they are an official Vectra release. See the
+A changed template that you pass on has to be open under the same license and
+has to say that it was changed. See the
 [plain-language license guide](USAGE_POLICY.md) for details.
 
 ## Features
@@ -506,11 +506,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 ## License
 
 Vectra is distributed under the
-[LaTeX Project Public License, version 1.3c or later](LICENSE).
-
-This work has the LPPL maintenance status `maintained`. The Current Maintainer
-is Yixuan Huang. Generated documents are not required to use the LPPL or display
-attribution solely because they were produced with Vectra.
+[GNU Affero General Public License, version 3 or any later version](LICENSE).
+Your CV stays yours, under any terms you choose. A changed template that you pass
+on has to be open under the same license.
 
 See [NOTICE](NOTICE) and [USAGE_POLICY.md](USAGE_POLICY.md) for project-specific
 clarifications.
@@ -521,4 +519,4 @@ For questions or collaboration, use the contact details below or consult the
 website for the latest information.
 
 - Website: [yixuanhuang.com](https://yixuanhuang.com)
-- Email: [yixhuang@umich.edu](mailto:yixhuang@umich.edu)
+- Email: [yixuan@yixuanhuang.com](mailto:yixuan@yixuanhuang.com)
